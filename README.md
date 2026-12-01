@@ -279,7 +279,7 @@ pkg> registry add https://github.com/JuliaComputing/DyadRegistry
 Synchronous execution requires SynchJulia 0.10 and SynchToolkit 0.6. The C back-end
 (`backend = :c`) and C export also need SynchJuliaC 0.10, loaded with `using SynchJuliaC`.
 SynchToolkit provides clock crossing and clocked arrays for multirate MPC. DiscreteComponents
-0.6 provides `AlphaBetaGammaFilter` for velocity estimation and `Latest` for clock crossing.
+0.7 provides `AlphaBetaGammaFilter` for velocity estimation and `Latest` for clock crossing.
 
 The checked-in `Manifest.toml` and `test/Manifest.toml` resolve these dependencies. Instantiate
 the package environment before running a hardware script:
