@@ -24,5 +24,5 @@ QuanserComponents = {path = ".."}
 
 [compat]
 BlockComponents = "5"
-DiscreteComponents = "0.6"
+DiscreteComponents = "0.7"
 MultibodyComponents = "0.3"
