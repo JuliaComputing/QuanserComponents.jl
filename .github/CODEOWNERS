@@ -1,0 +1,8 @@
+# User-facing paths require review from the listed owner
+/src/ @baggepinnen
+/dyad/ @baggepinnen
+/csrc/ @baggepinnen
+/examples/ @baggepinnen
+/assets/ @baggepinnen
+/README.md @baggepinnen
+/Project.toml @baggepinnen
