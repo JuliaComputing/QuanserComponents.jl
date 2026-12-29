@@ -85,8 +85,11 @@ function design_lqr(; Ts = 0.005, Q1 = [1000.0, 10.0, 1.0, 1.0], Q2 = 100.0,
         ssys.qubependulum.shoulder_joint.w,
         ssys.qubependulum.elbow_joint.w,
     ]
+    # `hybrid = false`: the continuous plant alone, discretized below. The default for a model
+    # with clocked partitions would fold them into a sampled-data system at their own clock.
     P = named_ss(model, [ssys.u_plant], outputs;
         op,
+        hybrid = false,
         loop_openings = [ssys.u_plant, ssys.shoulder_y, ssys.elbow_y],
         warn_empty_op = true,
         additional_passes = [SynchToolkit.compile_lustre],
