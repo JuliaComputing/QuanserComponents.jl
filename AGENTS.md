@@ -9,3 +9,7 @@ These rules apply to docstrings, documentation, comments, commit messages, pull-
 - Release notes must contain only user-facing changes and compatibility requirements. Do not include validation statements, test counts or results, CI status, or release-process details unless explicitly requested.
 - Release notes and Registrator trigger comments must not contain agent footers, hostnames, session identifiers or working directories.
 - When referencing issues or PRs, always prepend the repo name and make it a link. `#15` is confusing if it refers to issue or PR 15 in another repo.
+
+# Approval
+
+User-facing changes must be approved by `@baggepinnen`.
